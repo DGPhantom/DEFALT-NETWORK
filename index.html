@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+		* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 90%;
+    max-width: 50px;
+    text-align: center;
+}
+
+svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.mask polygon {
+    fill: url(#blue);
+    stroke: white;
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.logo-text {
+    color: white;
+    font-family: monospace;
+    font-size: clamp(35px, 10vw, 53px);
+    font-weight: 900;
+    letter-spacing: -5px;
+    margin-top: 55px;
+    image-rendering: pixelated;
+    text-shadow: 1px 1px white;
+    transform: scaleY(1.15);
+}
+.logo svg {
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+		
+		
+		* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo222 {
+    width: 95%;
+    max-width: 600px;
+}
+
+svg222 {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.outline222 {
+    fill: none;
+    stroke: #e5eaff;
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.blue-glow222 {
+    fill: none;
+    stroke: #287aff;
+    stroke-width: 12;
+    opacity: .18;
+    filter: blur(9px);
+}
+	</style>
+	
+	
+	
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>DEFALT//NETWORK — Private System</title>
+  <link rel="icon" href="assets/defalt-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="boot-screen" id="bootScreen">
+    <div class="boot-mark">D<span>//</span>F</div>
+    <div class="boot-label">INITIALIZING PRIVATE NETWORK</div>
+    <div class="boot-track"><i></i></div>
+    <div class="boot-status" id="bootStatus">LOADING CORE MODULES...</div>
+  </div>
+
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Defalt Network home">
+        <span class="brand-symbol">D<span>//</span></span>
+        <span class="brand-name">DEFALT<small>PRIVATE NETWORK</small></span>
+      </a>
+      <div class="side-label">SYSTEM MENU</div>
+      <nav class="navigation">
+        <button class="nav-link active" data-view="overview"><b>01</b><span>Overview</span><i>⌁</i></button>
+        <button class="nav-link" data-view="network"><b>02</b><span>Network Control</span><i>⌘</i></button>
+        <button class="nav-link" data-view="terminal"><b>03</b><span>Terminal</span><i>›_</i></button>
+        <button class="nav-link" data-view="dj"><b>04</b><span>DJ Interface</span><i>♫</i></button>
+        <button class="nav-link" data-view="identity"><b>05</b><span>Identity File</span><i>◈</i></button>
+        <button class="nav-link" data-view="blackroom"><b>06</b><span>Black Room</span><i>▣</i></button>
+		<button class="nav-link" data-view="callme"><b>07</b><span>Talk To Me</span><i>☏</i></button> 
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="live-indicator"><span></span> LOCAL SIMULATION ACTIVE</div>
+        <div class="side-version"><h3>DEFALT OS</h3> <span>v1.3.3</span>	</div>
+		  <br>
+		  <div class="side-version"><h3>BASED ON ctOS</h3> <span>v3.0</span></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+		  <div class="version-toper">
+        <div class="crumb"><span>DEFALT</span><b>/</b><strong id="crumbCurrent">OVERVIEW</strong></div> 
+		<div class="side-version"> <h3>DEFALT OS</h3>&nbsp; <span>v1.3.3</span>&nbsp; &nbsp; &nbsp; &nbsp;<h3>BASED ON ctOS</h3>&nbsp; <span>v3.0</span></div> 
+	
+		
+		  </div>
+		  
+        <div class="topbar-right">
+          <span class="clock" id="clock">00:00:00</span>
+          <span class="connection"><i></i> SECURE LOCAL</span>
+          <button class="icon-button" id="soundToggle" title="Toggle interface sounds" aria-label="Toggle interface sounds"><b>♫</b></button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-overview">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="blue-dot"></span> PRIVATE SYSTEM // ACCESS GRANTED</div>
+            <h1>WELCOME TO<br><em>THE NETWORK.</em></h1>
+            <p class="hero-description">You found the door. Don't expect a welcome mat.</p>
+            <div class="hero-actions">
+              <button class="primary-button" data-go="network">ENTER NETWORK <span>↗</span></button>
+              <button class="text-button" data-go="identity">WHO IS DEFALT? <span>→</span></button>
+            </div>
+          </div>
+          <div class="mask-stage">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="mask-frame">
+              <div class="logo222">
+
+<svg viewBox="0 0 600 700"
+xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+
+<pattern id="backgroundMatrix"
+width="85" height="60"
+patternUnits="userSpaceOnUse">
+
+<g fill="#484848" font-family="monospace">
+<text x="0" y="14" font-size="45">01010101</text>
+<text x="5" y="29" font-size="40">10100110</text>
+<text x="0" y="44" font-size="40">01011001</text>
+<text x="8" y="58" font-size="45">10101010</text>
+</g>
+
+<animatetransform
+attributeName="patternTransform"
+type="translate"
+from="0 0"
+to="0 60"
+dur="2.5s"
+repeatCount="indefinite"/>
+
+</pattern>
+
+<pattern id="grayBinary"
+width="55" height="45"
+patternUnits="userSpaceOnUse">
+
+<g fill="#e0e4ef" font-family="monospace">
+<text x="0" y="15" font-size="25">0101</text>
+<text x="4" y="30" font-size="25">1010</text>
+<text x="0" y="44" font-size="25">0101</text>
+</g>
+
+<animatetransform
+attributeName="patternTransform"
+type="translate"
+from="0 0"
+to="0 45"
+dur="2s"
+repeatCount="indefinite"/>
+
+</pattern>
+
+<pattern id="blueBinary"
+width="48" height="38"
+patternUnits="userSpaceOnUse">
+
+<g fill="#78aaff" font-family="monospace">
+<text x="0" y="15" font-size="20">0101</text>
+<text x="3" y="31" font-size="20">1010</text>
+</g>
+
+<animatetransform
+attributeName="patternTransform"
+type="translate"
+from="0 0"
+to="0 38"
+dur="1.7s"
+repeatCount="indefinite"/>
+
+</pattern>
+
+<clippath id="maskShape">
+
+<polygon points="
+55,130
+120,10
+255,45
+275,145
+225,205
+205,210
+40,155
+"/>
+
+<polygon points="
+545,130
+480,10
+345,45
+325,145
+375,205
+395,210
+560,155
+"/>
+
+<polygon points="
+40,155
+205,210
+190,235
+55,175
+"/>
+
+<polygon points="
+560,155
+395,210
+410,235
+545,175
+"/>
+
+<polygon points="
+205,210
+250,210
+270,390
+220,350
+165,300
+"/>
+
+<polygon points="
+395,210
+350,210
+330,390
+380,350
+435,300
+"/>
+
+<polygon points="
+250,210
+350,210
+390,390
+300,680
+210,390
+"/>
+
+<polygon points="
+165,300
+220,350
+300,680
+245,420
+"/>
+
+<polygon points="
+435,300
+380,350
+300,680
+355,420
+"/>
+
+</clippath>
+
+<clippath id="blueRegion">
+
+<polygon points="
+250,210
+350,210
+390,390
+300,680
+210,390
+"/>
+
+</clippath>
+
+</defs>
+
+<rect width="600" height="700" fill="#000"/>
+
+<rect width="600" height="700"
+fill="url(#backgroundMatrix)"
+opacity=".65"/>
+
+<g clip-path="url(#maskShape)">
+
+<rect width="600" height="700"
+fill="#020307"/>
+
+<rect width="600" height="700"
+fill="url(#grayBinary)"/>
+
+</g>
+
+<g clip-path="url(#blueRegion)">
+
+<rect width="600" height="700"
+fill="#020713"/>
+
+<rect width="600" height="700"
+fill="url(#blueBinary)"/>
+
+</g>
+
+<g class="outline222">
+
+<path d="
+M55 130
+L120 10
+L255 45
+L275 145
+L225 205
+L205 210
+L40 155
+Z"/>
+
+<path d="
+M545 130
+L480 10
+L345 45
+L325 145
+L375 205
+L395 210
+L560 155
+Z"/>
+
+<path d="
+M40 155
+L205 210
+L190 235
+"/>
+
+<path d="
+M560 155
+L395 210
+L410 235
+"/>
+
+<path d="M205 210 L395 210"/>
+
+<path d="
+M205 210
+L165 300
+L220 350
+L270 390
+"/>
+
+<path d="
+M395 210
+L435 300
+L380 350
+L330 390
+"/>
+
+<path d="
+M250 210
+L350 210
+L390 390
+L300 680
+L210 390
+Z"/>
+
+<path d="M250 210 L300 680"/>
+<path d="M350 210 L300 680"/>
+
+<path d="M165 300 L245 420 L300 680"/>
+<path d="M435 300 L355 420 L300 680"/>
+
+</g>
+
+<path class="blue-glow222"
+d="
+M250 210
+L350 210
+L390 390
+L300 680
+L210 390
+Z"/>
+
+<g fill="#e5edff">
+
+<rect x="35" y="150" width="20" height="3"/>
+<rect x="70" y="190" width="10" height="4"/>
+<rect x="90" y="230" width="15" height="3"/>
+
+<rect x="545" y="150" width="20" height="3"/>
+<rect x="520" y="190" width="10" height="4"/>
+<rect x="495" y="230" width="15" height="3"/>
+
+<rect x="195" y="275" width="15" height="3"/>
+<rect x="390" y="275" width="15" height="3"/>
+
+<rect x="225" y="390" width="15" height="3"/>
+<rect x="360" y="390" width="15" height="3"/>
+
+<rect x="285" y="675" width="10" height="4"/>
+<rect x="305" y="675" width="10" height="4"/>
+
+</g>
+
+
+</svg>
+</div>	
+              <span class="mask-cross cross-a">+</span><span class="mask-cross cross-b">+</span>
+              <span class="mask-caption">FIG. 01 — THE FACE BEHIND THE NOISE</span>
+            </div>
+            <div class="side-code"> <h2>Ð∃⨑ÅLŧ _∽∽ (:8> / 51.5072° N</h2></div>
+          </div>
+          <div class="hero-index">01 <span>/</span> 06</div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">SYSTEM SNAPSHOT</span><h2>LIVE <em>OVERVIEW</em></h2></div><span class="section-note">LOCAL ENVIRONMENT // SIMULATED DATA</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>NETWORK NODES</span><b>01</b></div><strong id="nodeCount">24</strong><small><i class="up-tick">▲</i> 4 ACTIVE CLUSTERS</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>SYSTEM LOAD</span><b>02</b></div><strong>38<span class="unit">%</span></strong><small>WITHIN NORMAL RANGE</small><div class="load-line"><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>UPTIME</span><b>03</b></div><strong id="uptime">00:00</strong><small>SESSION SINCE BOOT</small><div class="uptime-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>THREAT LEVEL</span><b>04</b></div><strong class="safe-word">LOW</strong><small>NO ACTIVE ALERTS</small><div class="threat-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        </div>
+
+        <div class="lower-grid">
+          <article class="panel activity-panel">
+            <div class="panel-heading"><div><span class="eyebrow">RECENT EVENTS</span><h3>ACTIVITY FEED</h3></div><span class="live-pill"><i></i> LIVE</span></div>
+            <div class="activity-list" id="activityList">
+              <div class="activity-item"><span class="activity-time">14:02:18</span><i class="activity-dot"></i><div><b>LOCAL CORE INITIALIZED</b><small>System services are ready</small></div><span class="event-tag">CORE</span></div>
+              <div class="activity-item"><span class="activity-time">14:02:12</span><i class="activity-dot"></i><div><b>NODE GROUP SYNCHRONIZED</b><small>24 simulated nodes available</small></div><span class="event-tag">NET</span></div>
+              <div class="activity-item"><span class="activity-time">14:02:04</span><i class="activity-dot"></i><div><b>IDENTITY FILE OPENED</b><small>Public profile cache loaded</small></div><span class="event-tag">FILE</span></div>
+            </div>
+          </article>
+          <article class="panel quote-panel">
+            <span class="eyebrow">SIGNAL / 001</span>
+            <div class="quote-mark">“</div>
+            <blockquote>The music is loud.<br>The message is louder.</blockquote>
+            <div class="quote-footer"><span>— D.</span><span>END TRANSMISSION</span></div>
+            <div class="quote-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-network">
+        <div class="page-heading"><span class="eyebrow">MODULE 02 // TOPOLOGY</span><h1>NETWORK <em>CONTROL</em></h1><p>A visual map of the local simulated network. No external systems are contacted.</p></div>
+        <div class="network-layout">
+          <article class="panel network-panel">
+            <div class="panel-heading"><div><span class="eyebrow">NODE MAP</span><h3>TOPOLOGY VIEW</h3></div><span class="live-pill"><i></i> SIMULATED</span></div>
+            <div class="network-map" id="networkMap">
+              <svg class="network-lines" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M350 205 L145 95 M350 205 L550 80 M350 205 L115 300 M350 205 L560 320 M350 205 L350 55 M350 205 L350 365 M145 95 L65 185 M550 80 L635 170 M115 300 L230 370 M560 320 L470 390 M145 95 L350 55 M550 80 L350 55 M115 300 L350 365 M560 320 L350 365"/>
+              </svg>
+              <div class="network-node central"><span>D</span><small>DEFALT CORE</small></div>
+              <div class="network-node n1"><span>01</span><small>NODE_01</small></div><div class="network-node n2"><span>02</span><small>NODE_02</small></div>
+              <div class="network-node n3"><span>03</span><small>NODE_03</small></div><div class="network-node n4"><span>04</span><small>NODE_04</small></div>
+              <div class="network-node n5"><span>05</span><small>NODE_05</small></div><div class="network-node n6"><span>06</span><small>NODE_06</small></div>
+              <div class="map-scan"></div>
+            </div>
+            <div class="map-legend"><span><i class="legend-core"></i> CORE</span><span><i class="legend-active"></i> ACTIVE NODE</span><span><i class="legend-idle"></i> IDLE NODE</span></div>
+          </article>
+          <article class="panel node-panel"><div class="panel-heading"><div><span class="eyebrow">NODE STATUS</span><h3>CONNECTED UNITS</h3></div></div><div id="nodeList" class="node-list"></div><button class="outline-button full-button" id="refreshNodes">↻ REFRESH SIMULATION</button></article>
+        </div>
+      </section>
+
+      <section class="view" id="view-terminal">
+        <div class="page-heading"><span class="eyebrow">MODULE 03 // COMMAND LINE</span><h1>LOCAL <em>TERMINAL</em></h1><p>A harmless command-line playground with built-in demo commands.</p></div>
+        <article class="terminal-window">
+          <div class="terminal-title"><span><i></i><i></i><i></i></span><b>DEFALT://LOCAL_TERMINAL</b><small>SIMULATION ONLY</small></div>
+          <div class="terminal-output" id="terminalOutput"><p class="terminal-muted">DEFALT OS [Version 1.3.0]</p><p>Local simulation shell. Type <b>help</b> to see available commands.</p><p class="terminal-muted">This terminal does not execute operating-system commands.</p><br></div>
+          <form id="terminalForm" class="terminal-form"><label for="terminalInput">guest@defalt:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command..." aria-label="Terminal command"><button type="submit">RUN ↵</button></form>
+          <div class="terminal-foot"><span>LOCAL SHELL</span><span>INPUT READY <i></i></span></div>
+        </article>
+        <div class="command-hints"><span>AVAILABLE COMMANDS</span><button data-command="help">help</button><button data-command="status">status</button><button data-command="whoami">whoami</button><button data-command="scan">scan</button><button data-command="clear">clear</button></div>
+      </section>
+
+      <section class="view" id="view-dj">
+        <div class="page-heading"><span class="eyebrow">MODULE 04 // AUDIO LAB</span><h1>DJ <em>INTERFACE</em></h1><p>Two local decks, a crossfader and a private mix room. Load audio files from your device.</p></div>
+        <article class="panel background-music-panel">
+          <div class="background-music-title"><span class="eyebrow">SYSTEM AUDIO // BACKGROUND CHANNEL</span><strong>DEFALT BACKGROUND TRACK</strong><small>BACKGROUND MUSIC CONTROL</small></div>
+          <button id="backgroundToggle" class="background-toggle" type="button" aria-label="Pause background music" aria-pressed="true">Ⅱ</button>
+          <div class="background-volume-control"><label for="backgroundVolume">VOLUME <b id="backgroundVolumeValue">65%</b></label><input id="backgroundVolume" type="range" min="0" max="1" step="0.01" value="0.65"></div>
+          <span class="background-music-status" id="backgroundMusicStatus">AUTO-PAUSE WHILE DJ DECKS PLAY</span>
+        </article>
+        <div class="advanced-dj-layout">
+          <article class="panel advanced-deck" data-deck="A">
+            <div class="panel-heading"><div><span class="eyebrow">DECK A / CHANNEL 01</span><h3>LEFT TURNTABLE</h3></div><span class="live-pill"><i></i> <span id="deckAState">READY</span></span></div>
+            <div class="turntable-wrap"><div class="turntable" id="turntableA"><div class="vinyl"><div class="vinyl-grooves"></div><div class="vinyl-label"><span>D</span><small>DEFALT<br>RECORDS</small></div></div><div class="tonearm"></div></div><div class="deck-readout"><span id="trackNameA">NO TRACK LOADED</span><small id="trackTimeA">00:00 / 00:00</small></div></div>
+            <div class="waveform" id="waveformA"></div>
+            <div class="player-controls"><button id="playA" class="play-button" aria-label="Play or pause Deck A">▶</button><button id="stopA" class="control-button" aria-label="Stop Deck A">■</button><button id="cueA" class="control-button" type="button">CUE</button><label class="load-button">LOAD TRACK<input id="fileA" type="file" accept="audio/*"></label></div>
+            <input id="seekA" class="seek-bar" type="range" min="0" max="100" value="0" aria-label="Seek Deck A">
+            <div class="volume-row"><span>DECK VOLUME</span><input id="volumeA" type="range" min="0" max="1" step="0.01" value="0.8"><span id="volumeAValue">80%</span></div>
+			  
+			  <div class="volume-row">
+  <span>PITCH / SPEED</span>
+  <input id="pitchA" type="range"
+    min="0.8" max="1.2" step="0.01" value="1">
+  <span id="pitchAValue">100%</span>
+</div>
+
+<div class="deck-extra-controls">
+  <button id="loopA" class="control-button" type="button">
+    LOOP: OFF
+  </button>
+</div>
+            <audio id="audioA" preload="metadata"></audio>
+          </article>
+          <article class="panel advanced-deck" data-deck="B">
+            <div class="panel-heading"><div><span class="eyebrow">DECK B / CHANNEL 02</span><h3>RIGHT TURNTABLE</h3></div><span class="live-pill"><i></i> <span id="deckBState">READY</span></span></div>
+            <div class="turntable-wrap"><div class="turntable" id="turntableB"><div class="vinyl"><div class="vinyl-grooves"></div><div class="vinyl-label"><span>D</span><small>DEFALT<br>RECORDS</small></div></div><div class="tonearm"></div></div><div class="deck-readout"><span id="trackNameB">NO TRACK LOADED</span><small id="trackTimeB">00:00 / 00:00</small></div></div>
+            <div class="waveform" id="waveformB"></div>
+            <div class="player-controls"><button id="playB" class="play-button" aria-label="Play or pause Deck B">▶</button><button id="stopB" class="control-button" aria-label="Stop Deck B">■</button><button id="cueB" class="control-button" type="button">CUE</button><label class="load-button">LOAD TRACK<input id="fileB" type="file" accept="audio/*"></label></div>
+            <input id="seekB" class="seek-bar" type="range" min="0" max="100" value="0" aria-label="Seek Deck B">
+            <div class="volume-row"><span>DECK VOLUME</span><input id="volumeB" type="range" min="0" max="1" step="0.01" value="0.8"><span id="volumeBValue">80%</span></div>
+			  
+			  <div class="volume-row">
+  <span>PITCH / SPEED</span>
+  <input id="pitchB" type="range"
+    min="0.8" max="1.2" step="0.01" value="1">
+  <span id="pitchBValue">100%</span>
+</div>
+
+<div class="deck-extra-controls">
+  <button id="loopB" class="control-button" type="button">
+    LOOP: OFF
+  </button>
+</div>
+            <audio id="audioB" preload="metadata"></audio>
+          </article>
+          <article class="panel dj-master-panel">
+            <div><span class="eyebrow">MASTER MIXER</span><h3>FREQUENCY CONTROL</h3></div>
+            <div class="master-controls">
+              <div class="crossfader-block"><label for="crossfader">CROSSFADER <span>A ◀ / ▶ B</span></label><input id="crossfader" type="range" min="0" max="100" value="50"><div class="cross-labels"><span>DECK A</span><span>CENTER</span><span>DECK B</span></div></div>
+              <div class="eq-controls"><label>LOW <input id="eqLow" type="range" min="0" max="100" value="50"></label><label>MID <input id="eqMid" type="range" min="0" max="100" value="50"></label><label>HIGH <input id="eqHigh" type="range" min="0" max="100" value="50"></label></div>
+				
+				<div class="crossfader-block">
+  <label for="masterVolume">
+    MASTER OUTPUT
+    <span id="masterVolumeValue">85%</span>
+  </label>
+
+  <input id="masterVolume" type="range"
+    min="0" max="1" step="0.01" value="0.85">
+</div>
+<div class="master-volume-control">
+  <label for="bassBoost">
+    BASS BOOST
+    <span id="bassBoostValue">0%</span>
+  </label>
+
+  <input
+    type="range"
+    id="bassBoost"
+    min="0"
+    max="100"
+    value="0"
+    step="1"
+  >
+</div>
+              <button id="autoMix" class="outline-button" type="button">▶ AUTO MIX: OFF</button>
+              <span id="autoMixStatus" class="mixer-note">LOAD BOTH DECKS TO BEGIN A MIX</span>
+            </div>
+            <div class="history-block"><span class="eyebrow">SESSION TRACK HISTORY</span><ol id="trackHistory"><li>NO TRACKS LOADED</li></ol></div>
+           <div class="mixer-note">
+  LOCAL AUDIO ONLY // REAL-TIME EQ PROCESSING // MASTER MIX ACTIVE
+</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-identity">
+        <div class="page-heading"><span class="eyebrow">MODULE 05 // PERSONNEL ARCHIVE</span><h1>IDENTITY <em>FILE</em></h1><p>A fictional character profile inspired by the Watch Dogs universe.</p></div>
+        <div class="identity-layout">
+          <div class="identity-poster"><div class="poster-top">PERSONNEL ARCHIVE / WD-01</div>
+			  <img class="defalt-photo2" src="assets/defalt3.jpg" alt="Defalt's blue illuminated mask">
+				  <div class="poster-mouth"></div>
+			  <div class="poster-name">DEFALT<span>//</span></div>
+			  <div class="poster-bottom">UNKNOWN IS A FREQUENCY.
+				                        <br><br>
+				                        DEFALT IS STILL ONLINE🎧🔵   </div> 
+			  
+			  
+			  <div class="poster-stamp">CLASSIFIED<br>FICTIONAL FILE</div></div>
+          <article class="panel identity-info"><span class="eyebrow">SUBJECT // DEDSEC-RELATED FIGURE</span><h2>THE DJ.<br><em>THE DISRUPTOR.</em></h2><p>Defalt is a masked DJ and hacker figure from <i>Watch Dogs</i>. He uses sound, spectacle and misdirection as part of his public persona. The mask is more than a disguise: it is a recognizable symbol that turns the performer into a signal.</p><div class="identity-facts"><div>
+			  
+			  <small>FULL NAME</small><b>Markowicz,JB</b>
+			  </div><div>
+			  <small>KNOWN ALIAS</small>
+			  <b>Defalt <br>
+                 Ratboy<br>
+                 The rat<br>
+                 Defect<br>
+                 ~~(8:><br>
+                 Emperor Rat
+			  </b>
+			  </div>
+			  <div>
+				  <small>PROFESSION</small> <b><b class="blue-text"> Black hat hacker<br>
+Professional Hacker<br>
+DJ  </b></b>
+			  </div>
+			  <div>
+				  <small>AFFILIATION[S]</small> <b><b class="blue-text"> 
+				  Dot conneXion<br>
+				  Blume Corporation<br>
+				  DEDSEC
+				  </b></b>
+			  </div>
+			  
+			  
+			  
+			  <div>
+			  <small>PUBLIC IMAGE</small><b>MASKED DJ</b>
+			  
+			  </div><div><small>STATUS</small><b class="blue-text">ARCHIVED</b></div>
+			  <div> 
+				  <small>INCOME</small>
+				  <b class="blue-text">$8,675,300</b>
+			  </div>
+			  <div>
+				  <small>TELL YOU FOR YOU</small>
+				  <b class="blue-text">STAY CALM <b class="blue-dot"></b>COME CLOSER  </b>
+			  </div>
+			  
+			  </div>
+			  
+			  <div class="identity-quote">“You can hide a face. You can't mute a signal.”</div></article>
+        </div>
+		  
+      </section>
+
+      <section class="view" id="view-blackroom">
+        <div class="page-heading"><span class="eyebrow">MODULE 06 // RESTRICTED ARCHIVE</span><h1>THE <em>BLACK ROOM</em></h1><p>Some doors are just part of the show. This one has a local access puzzle.</p></div>
+        <div class="blackroom-wrap">
+          <div class="blackroom-lock"><div class="lock-rings"><div class="lock-core">D<span>//</span></div></div>
+			  
+			  <span class="eyebrow">LOCAL ACCESS GATE</span><h2>IDENTIFY <em>YOURSELF.</em>
+				  </h2><p>Enter the demo access phrase to open the archive.</p><form id="accessForm" novalidate><input id="accessCode" type="password" placeholder="ACCESS PHRASE" autocomplete="off"><button class="primary-button" type="submit">VERIFY ACCESS ↗</button></form><small class="access-hint">HINT: THE DJ'S NAME, IN LOWERCASE.</small><div id="accessMessage" class="access-message" aria-live="polite"></div></div>
+          <div class="blackroom-content hidden" id="blackroomContent">
+            <span class="eyebrow">ACCESS GRANTED // ARCHIVE 000</span><h2>WELCOME TO THE <em>BLACK ROOM.</em></h2>
+            <p>Local records recovered from the signal. Select a file to inspect its contents.</p>
+            <div class="archive-browser">
+              <button type="button" class="archive-record active" data-record="signal"><b>FILE_000</b><span>THE SIGNAL</span><small>CORE MESSAGE</small></button>
+              <button type="button" class="archive-record" data-record="audio"><b>FILE_014</b><span>AUDIO ARCHIVE</span><small>DJ RECORDS</small></button>
+              <button type="button" class="archive-record" data-record="visual"><b>FILE_027</b><span>VISUAL RECORDS</span><small>MASK / PHOTOGRAPHS</small></button>
+              <button type="button" class="archive-record" data-record="logs"><b>FILE_404</b><span>SYSTEM LOGS</span><small>SESSION EVENTS</small></button>
+            </div>
+            <div class="archive-card" id="archiveDetail"><b>FILE_000 — THE SIGNAL</b><p>Every system has a rhythm. Every rhythm leaves a trace. The trick is knowing which sound matters.</p><span>END OF FILE</span></div>
+            <div class="archive-transmission">
+              <span class="eyebrow">UNLISTED TRANSMISSION</span>
+              <p>A message is buried in the archive. Enter the phrase to reveal it.</p>
+              <form id="transmissionForm" novalidate><input id="transmissionPhrase" type="text" placeholder="ENTER PHRASE" autocomplete="off"><button class="outline-button" type="submit">DECODE ↗</button></form>
+              <div id="transmissionMessage" class="transmission-message" aria-live="polite"></div>
+            </div>
+            <button type="button" class="outline-button" id="lockRoom">↻ LOCK ARCHIVE</button>
+          </div>
+        </div>
+      </section>
+		
+		<section class="view" id="view-callme">
+
+  <div class="page-heading">
+    <span class="eyebrow">MODULE 07 // COMMUNICATION</span>
+    <h1>CALL <em>FOR ME</em></h1>
+    <p>Communication channels // Choose your connection.</p>
+  </div>
+
+  <div class="callme-container">
+
+    <div class="callme-header">
+      <div class="callme-signal">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div>
+        <span class="eyebrow">INCOMING CONNECTION AVAILABLE</span>
+        <h2>LET'S <em>CONNECT.</em></h2>
+        <p>Available communication channels are listed below.</p>
+      </div>
+
+      <div class="callme-status">
+        <i></i> ONLINE
+      </div>
+    </div>
+
+    <div class="callme-cards">
+
+      <article class="callme-card">
+        <div class="callme-card-top">
+          <span>CHANNEL_01</span>
+          <span class="callme-icon">☏</span>
+        </div>
+
+        <div class="callme-card-content">
+          <small>DIRECT COMMUNICATION</small>
+          <h3>PHONE <em>NUMBER</em></h3>
+          <p id="contactPhone">+989917797537</p>
+        </div>
+
+        <a href="tel:+98 9917797537" class="callme-link">
+          CALL NOW <span>↗</span>
+        </a>
+      </article>
+
+      <article class="callme-card">
+        <div class="callme-card-top">
+          <span>CHANNEL_02</span>
+          <span class="callme-icon">✉</span>
+        </div>
+
+        <div class="callme-card-content">
+          <small>MAIL CONNECTION</small>
+          <h3>EMAIL <em>ADDRESS</em></h3>
+          <p id="contactEmail">mohammadnavidkia88@gmail.com</p>
+        </div>
+
+        <a href="mailto:yourmail@example.com" class="callme-link">
+          OPEN EMAIL <span>↗</span>
+        </a>
+      </article>
+
+      <article class="callme-card">
+        <div class="callme-card-top">
+          <span>CHANNEL_03</span>
+          <span class="callme-icon">➤</span>
+        </div>
+
+        <div class="callme-card-content">
+          <small>INSTANT CONNECTION</small>
+          <h3>TELEGRAM <em>ID</em></h3>
+          <p id="contactTelegram">@dedsec170</p>
+        </div>
+
+        <a href="https://t.me/dedsec170"
+           target="_blank"
+           rel="noopener"
+           class="callme-link">
+          OPEN TELEGRAM <span>↗</span>
+        </a>
+		 
+      </article>
+  <article class="callme-card">
+        <div class="callme-card-top">
+          <span>CHANNEL_04</span>
+          <span class="callme-icon">➤</span>
+        </div>
+			   
+		   <div class="callme-card-content">
+          <small>INSTANT CONNECTION</small>
+          <h3>Rubika <em>ID</em></h3>
+          <p id="contactRubika">@Glitch_Error404</p>
+        </div>
+
+        <a href="https://rubika.ir/@Glitch_Error404"
+           target="_blank"
+           rel="noopener"
+           class="callme-link">
+          OPEN Rubika <span>↗</span>
+        </a>
+		</article>
+    </div>
+
+    <div class="callme-footer">
+      <span>DEFALT NETWORK // COMMUNICATION HUB</span>
+      <span>END-TO-END CONTACT CHANNELS</span>
+    </div>
+
+  </div>
+
+</section>
+		
+		
+		
+		
+
+<footer class="footer">
+      <div class="logo-DN"><h3><span>DEFALT<span class="footer-red">//</span>NETWORK</span></h3>
+		  
+		  </div> 
+		<div class="foot-texts" >
+		<h3>  <span>BUILT FOR THE NOISE <b>•</b> <b><a class="powered-by-link" href="#"> POWERED BY </a>PROFESSIONAL HACKER</b></span></h3>
+		<div class="logo">
+
+
+<svg viewBox="100 100 700 800"
+     xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+  <lineargradient id="blue" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#001039"/>
+    <stop offset="55%" stop-color="#073fe8"/>
+    <stop offset="100%" stop-color="#00133f"/>
+  </lineargradient>
+</defs>
+
+<g fill="url(#blue)"
+   stroke="#fff"
+   stroke-width="3.5"
+   stroke-linejoin="round"
+   stroke-linecap="round">
+  <path d="
+    M129 288
+    L210 127
+    L375 168
+    L396 270
+    L350 352
+    L315 356
+    Z"/>
+
+  <path d="
+    M129 288
+    L315 356
+    L306 382
+    Z"/>
+
+  <path d="
+    M768 288
+    L684 127
+    L526 168
+    L505 270
+    L560 352
+    L586 356
+    Z"/>
+
+  <path d="
+    M768 288
+    L586 356
+    L598 382
+    Z"/>
+
+  <path d="
+    M315 356
+    L350 352
+    L395 560
+    L260 485
+    Z"/>
+
+  <path d="
+    M546 352
+    L586 356
+    L642 485
+    L506 560
+    Z"/>
+
+  <path d="
+    M350 352
+    L546 352
+    L450 866
+    Z"/>
+
+  <path d="
+    M330 530
+    L395 560
+    L450 866
+    Z"/>
+
+  <path d="
+    M570 530
+    L506 560
+    L450 866
+    Z"/>
+
+</g>
+
+</svg>
+				
+
+</div> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <h3><span>© <span id="year"></span> Ð∃⨑ÅLŧ  SYSTEMS</span></h3></div> 
+		</footer>
+    </main>
+  </div>
+	  
+  <audio id="backgroundMusic" src="assets/defalt-back%20audio.mp3" loop preload="auto"></audio>
+  <script src="js/app.js"></script>
+</body>
+</html>
